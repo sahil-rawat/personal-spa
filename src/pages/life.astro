@@ -12,8 +12,11 @@ const posts = (await getPosts()).filter(isLifePost);
 
   <main id="main" class="wrap-narrow pt-14 pb-4">
     <h1 class="h-page mb-2">Life</h1>
-    <p class="text-[var(--text-muted)] mb-10 max-w-xl">
-      Away from the keyboard.
+    <p class="text-lg text-[var(--text-high)] mb-3 max-w-xl">Away from the keyboard.</p>
+    <p class="text-[var(--text-muted)] leading-relaxed mb-10 max-w-xl">
+      This is where I write about the parts of life that aren't code: moving to a new country, the
+      places I travel to, the food I find, and the small lessons from figuring things out as I go.
+      Expect honest notes and photos, not polished guides.
     </p>
 
     {posts.length > 0 ? (
