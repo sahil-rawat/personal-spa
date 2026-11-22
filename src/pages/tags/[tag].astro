@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 const { tag, posts } = Astro.props;
 ---
 
-<BaseLayout title={`#${tag} — Sahil Singh Rawat`} description={`${posts.length} article${posts.length === 1 ? '' : 's'} tagged ${tag}.`}>
+<BaseLayout title={`#${tag} — Sahil`} description={`${posts.length} article${posts.length === 1 ? '' : 's'} tagged ${tag}.`}>
   <SiteHeader active="engineering" />
   <main id="main" class="wrap-narrow pt-14 space-y-8">
     <div>
