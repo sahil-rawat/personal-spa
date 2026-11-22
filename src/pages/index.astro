@@ -3,9 +3,9 @@ import fs from 'node:fs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
-import { getPosts, postUrl, isoDay, normalizeCategory } from '../lib/posts';
+import { isLifePost, getPosts, postUrl, isoDay, normalizeCategory } from '../lib/posts';
 
-const posts = await getPosts();
+const posts = (await getPosts()).filter((p) => !isLifePost(p));
 const featured = posts.filter((p) => p.data.featured);
 // Drop a photo at public/assets/img/me.jpg and it appears automatically.
 const hasPhoto = fs.existsSync('public/assets/img/me.jpg');

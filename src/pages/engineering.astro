@@ -3,10 +3,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import {
-  getPosts, normalizeCategory, postSlug, postDescription, isoDay, slugify, seriesParts, allSeries,
+  isLifePost, getPosts, normalizeCategory, postSlug, postDescription, isoDay, slugify, seriesParts, allSeries,
 } from '../lib/posts';
 
-const allPosts = await getPosts();
+const allPosts = (await getPosts()).filter((p) => !isLifePost(p));
 
 const toItem = (p: (typeof allPosts)[number]) => ({
   title: p.data.title,

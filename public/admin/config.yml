@@ -39,6 +39,10 @@ collections:
           - Recon
           - Research
           - Intro
+          - Life
+          - Travel
+          - Chess
+          - Moving
         hint: "The first one is the primary category used for filtering."
       - { label: Series, name: series, widget: string, required: false, hint: "Exact series name (e.g. Intro to C) to group multi-part posts. Leave empty for standalone posts." }
       - { label: Tags, name: tags, widget: list, required: false }

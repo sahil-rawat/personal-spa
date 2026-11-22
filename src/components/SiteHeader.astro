@@ -10,13 +10,14 @@ const cur = (name: string) => (active === name ? 'page' : undefined);
     <a href="/" class="text-[0.95rem] font-semibold tracking-tight text-[var(--text-high)]" aria-label="Sahil Singh Rawat, home">
       sahil<span class="dot-mark">.</span>
     </a>
-    <nav aria-label="Primary" class="flex items-center gap-3.5 sm:gap-6 text-sm">
+    <nav aria-label="Primary" class="flex items-center gap-2.5 min-[420px]:gap-3.5 sm:gap-6 text-sm">
       <a href="/" class="nav-link" aria-current={cur('home')}>Home</a>
       <a href="/engineering/" class="nav-link" aria-current={cur('engineering')}>Engineering</a>
+      <a href="/life/" class="nav-link" aria-current={cur('life')}>Life</a>
       <a href="/about/" class="nav-link" aria-current={cur('about')}>About</a>
-      <span class="flex items-center gap-1.5 ml-1">
+      <span class="flex items-center gap-1 sm:gap-1.5 sm:ml-1">
         <button type="button" data-open-palette aria-label="Open command palette" class="icon-btn hidden md:inline-flex">⌘K</button>
-        <AccentPicker />
+        <span class="hidden min-[480px]:inline-flex"><AccentPicker /></span>
         <ThemeToggle />
       </span>
     </nav>
