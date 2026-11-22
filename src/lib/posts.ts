@@ -68,7 +68,7 @@ export async function getPosts(): Promise<Post[]> {
 }
 
 /** Categories that belong in the Life section (everything else is Engineering). */
-export const LIFE_CATEGORIES = ['life', 'travel', 'chess', 'moving'];
+export const LIFE_CATEGORIES = ['life', 'travel', 'moving'];
 
 export function isLifePost(post: Post): boolean {
   return LIFE_CATEGORIES.includes((post.data.categories?.[0] ?? '').trim().toLowerCase());
