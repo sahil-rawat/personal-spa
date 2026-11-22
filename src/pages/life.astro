@@ -13,7 +13,7 @@ const posts = (await getPosts()).filter(isLifePost);
   <main id="main" class="wrap-narrow pt-14 pb-4">
     <h1 class="h-page mb-2">Life</h1>
     <p class="text-[var(--text-muted)] mb-10 max-w-xl">
-      The non-code side: moving to a new country, travelling, chess and whatever else I'm noticing.
+      Life outside the code: new places, chess, and the small things I pick up along the way.
     </p>
 
     {posts.length > 0 ? (
@@ -34,8 +34,7 @@ const posts = (await getPosts()).filter(isLifePost);
       <section class="border-l-4 border-[var(--accent-fill)] pl-5 py-1 max-w-xl" aria-labelledby="soon">
         <h2 id="soon" class="text-lg font-semibold text-[var(--text-high)] mb-2">Nothing here yet</h2>
         <p class="text-[var(--text-body)] leading-relaxed mb-4">
-          This corner is just getting started. Stories will land here once I begin the move and the
-          trips that come after it.
+          Still empty for now. The first posts will show up once I start exploring, so check back soon.
         </p>
         <p class="text-[var(--text-muted)] text-sm">
           Want to know when the first one is up? Follow the <a href="/rss.xml" class="text-[var(--text-high)] border-b border-[var(--border-hover)] hover:border-[var(--text-high)]">RSS feed</a>{' '}
