@@ -36,7 +36,7 @@ const outdated = ageYears >= 2;
 const readingTime = remarkPluginFrontmatter?.readingTime || '4 min read';
 ---
 
-<BaseLayout title={`${post.data.title} — Sahil`} description={postDescription(post)} type="article" publishedTime={post.data.date.toISOString()} image={`/og/${slug}.png`}>
+<BaseLayout title={`${post.data.title} - Sahil`} description={postDescription(post)} type="article" publishedTime={post.data.date.toISOString()} image={`/og/${slug}.png`}>
 
   <div id="scroll-progress" class="fixed top-0 left-0 h-0.5 z-[100] w-0 transition-all duration-75 ease-out" style="background: var(--accent-fill)"></div>
 
