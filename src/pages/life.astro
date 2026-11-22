@@ -7,13 +7,13 @@ import { getPosts, isLifePost, isoDay, normalizeCategory, postDescription, postU
 const posts = (await getPosts()).filter(isLifePost);
 ---
 
-<BaseLayout title="Life — Sahil Singh Rawat" description="Off the clock, out in the world: moving, travelling and everyday life.">
+<BaseLayout title="Life — Sahil Singh Rawat" description="Away from the keyboard: moving, travelling and everyday life.">
   <SiteHeader active="life" />
 
   <main id="main" class="wrap-narrow pt-14 pb-4">
     <h1 class="h-page mb-2">Life</h1>
     <p class="text-[var(--text-muted)] mb-10 max-w-xl">
-      Off the clock, out in the world.
+      Away from the keyboard.
     </p>
 
     {posts.length > 0 ? (
